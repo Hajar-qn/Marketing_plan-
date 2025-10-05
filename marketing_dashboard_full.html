@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketing Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            background-color: #34495e;
+        }
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            flex: 1;
+            text-align: center;
+        }
+        nav a:hover {
+            background-color: #1abc9c;
+        }
+        main {
+            padding: 20px;
+        }
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            margin-top: 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #2c3e50;
+            color: white;
+        }
+        .report-container {
+            margin-top: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 10px;
+            background-color: #fafafa;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>لوحة تحكم التسويق</h1>
+</header>
+
+<nav>
+    <a href="#daily-plan">الخطة اليومية</a>
+    <a href="#reports">التقارير</a>
+    <a href="#analytics">التحليلات</a>
+</nav>
+
+<main>
+    <!-- الخطة اليومية -->
+    <section id="daily-plan">
+        <h2>الخطة اليومية</h2>
+        <p>هنا يمكنك متابعة مهام اليوم والخطة اليومية للتسويق.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>المهمة</th>
+                    <th>الوصف</th>
+                    <th>الحالة</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>إرسال البريد الإلكتروني</td>
+                    <td>إرسال حملة البريد الإلكتروني للعملاء</td>
+                    <td>مكتمل</td>
+                </tr>
+                <tr>
+                    <td>نشر محتوى على السوشيال ميديا</td>
+                    <td>مشاركة بوست يوم المعلم العالمي على Instagram</td>
+                    <td>قيد التنفيذ</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- التقارير -->
+    <section id="reports">
+        <h2>التقارير</h2>
+        <p>محتوى جميع التقارير مدمج هنا:</p>
+
+        <div class="report-container" id="daily-report">
+            <h3>تقرير يومي</h3>
+            <p>هذا هو محتوى التقرير اليومي: إحصاءات البريد الإلكتروني، أداء حملات السوشيال ميديا، وملاحظات الفريق.</p>
+        </div>
+
+        <div class="report-container" id="weekly-report">
+            <h3>تقرير أسبوعي</h3>
+            <p>هذا هو محتوى التقرير الأسبوعي: ملخص الأداء الأسبوعي للحملات، تحليلات المتابعين، وتقييم أهداف الأسبوع.</p>
+        </div>
+
+        <div class="report-container" id="monthly-report">
+            <h3>تقرير شهري</h3>
+            <p>هذا هو محتوى التقرير الشهري: تحليل شامل للمبيعات، معدل النمو، التفاعل مع الحملات، والتوصيات للشهر القادم.</p>
+        </div>
+    </section>
+
+    <!-- التحليلات -->
+    <section id="analytics">
+        <h2>التحليلات</h2>
+        <p>هنا تعرض الرسوم البيانية لأداء الحملات التسويقية.</p>
+        <img src="analytics_placeholder.png" alt="Analytics Chart" style="width:100%; max-width:800px;">
+    </section>
+</main>
+
+</body>
+</html>
